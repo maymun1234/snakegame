@@ -1,0 +1,16 @@
+".\Source\3.hw\libs\glut32.lib"
+".\Release\main.obj"
+".\Release\mainmenu.obj"
+".\Release\clickmanager.obj"
+
+
+".\Release\gameplay.obj"
+".\Release\hud.obj"
+
+".\Release\food.obj"
+".\Release\stats.obj"
+
+
+".\Release\shapelib.obj"
+".\Release\automated.obj"
+".\Release\save.obj"
